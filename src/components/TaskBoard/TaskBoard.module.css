@@ -1,0 +1,89 @@
+.board {
+  padding: 16px;
+}
+
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  margin-bottom: 16px;
+  padding: 12px;
+  background: #f8f9fa;
+  border-radius: 8px;
+}
+
+.toolbar label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #555;
+}
+
+.toolbar select,
+.toolbar input {
+  padding: 6px 10px;
+  border: 1px solid #d0d0d0;
+  border-radius: 6px;
+  font-size: 13px;
+}
+
+.sortButtons {
+  display: flex;
+  gap: 4px;
+}
+
+.sortBtn {
+  padding: 6px 12px;
+  border: 1px solid #d0d0d0;
+  border-radius: 6px;
+  font-size: 12px;
+  background: #fff;
+  cursor: pointer;
+}
+
+.sortBtnActive {
+  background: #2563eb;
+  color: #fff;
+  border-color: #2563eb;
+}
+
+.addBtn {
+  padding: 8px 16px;
+  background: #2563eb;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+  margin-left: auto;
+}
+
+.addBtn:hover {
+  background: #1d4ed8;
+}
+
+.columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 16px;
+}
+
+.column {
+  background: #f0f2f5;
+  border-radius: 8px;
+  padding: 12px;
+  min-height: 200px;
+}
+
+.columnHeader {
+  font-weight: 700;
+  font-size: 14px;
+  margin-bottom: 12px;
+  color: #333;
+}
+
+.count {
+  font-weight: 400;
+  color: #888;
+  margin-left: 6px;
+}
